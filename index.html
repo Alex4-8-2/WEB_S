@@ -1,0 +1,741 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Senderos del Sol - Turismo en Bolivia</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Topbar -->
+  <header class="topbar">
+    <div class="container">
+      <div class="logo">SENDEROS DEL SOL</div>
+      <nav class="nav">
+        <a href="#inicio">Inicio</a>
+        <button class="link-like" id="btnCliente">Cliente</button>
+        <button class="link-like" id="btnNuevoCliente">Nuevo Cliente</button>
+        <a href="#nosotros">Descubre Más Sobre Nosotros</a>
+        <a href="#paquetes">Paquetes</a>
+        <!-- Eliminado enlace a Reservas -->
+        <a href="#contacto">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Inicio: Hero 3 videos -->
+  <section id="inicio" class="section">
+    <div class="hero">
+      <div class="hero-video-row">
+        <video class="hero-video" autoplay muted loop playsinline>
+          <source src="assets/video1.mp4" type="video/mp4" />
+        </video>
+        <video class="hero-video" autoplay muted loop playsinline>
+          <source src="assets/video2.mp4" type="video/mp4" />
+        </video>
+        <video class="hero-video" autoplay muted loop playsinline>
+          <source src="assets/video3.mp4" type="video/mp4" />
+        </video>
+      </div>
+      <div class="hero-overlay"></div>
+      <div class="hero-content container">
+        <h1>Explora los tesoros de Bolivia</h1>
+        <p>Seguro, confortable y elegante. Paquetes con transporte y hospedaje a tu medida.</p>
+        <!-- Al apretar, pedir acceso (login/registro) -->
+        <a href="#paquetes" class="btn-primary" id="ctaReservar">Reservar ahora</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Nosotros -->
+  <section id="nosotros" class="section hidden">
+    <div class="about-hero">
+      <div class="about-overlay"></div>
+      <div class="container about-header">
+        <h2>Descubre Más Sobre Nosotros</h2>
+        <p>Conoce nuestra misión, visión, valores y el equipo que hace posible Senderos del Sol.</p>
+      </div>
+    </div>
+
+    <div class="container about">
+      <div class="about-grid">
+        <div class="about-card">
+          <h3>Misión</h3>
+          <p>Ofrecer experiencias turísticas únicas y personalizadas que muestren la riqueza sociocultural y natural de Bolivia, con compromiso sostenible.</p>
+        </div>
+        <div class="about-card">
+          <h3>Visión</h3>
+          <p>Ser la agencia líder en Bolivia, reconocida por innovación, alto nivel de calidad y responsabilidad ambiental.</p>
+        </div>
+        <div class="about-card">
+          <h3>Valores</h3>
+          <p>Compromiso, Calidad, Sostenibilidad, Innovación y Pasión por la naturaleza.</p>
+        </div>
+      </div>
+
+      <h3>Nuestro Equipo</h3>
+      <div class="team-grid">
+        <div class="team-card">
+          <img src="assets/equipo-Alexander.jpg" alt="Alexander Choque Sirpa" />
+          <div>
+            <strong>Alexander Choque Sirpa</strong>
+            <span>Director General</span>
+            <small>15+ años de experiencia</small>
+          </div>
+        </div>
+
+        <div class="team-card">
+          <img src="assets/equipo-John.jpg" alt="John Luis Almaraz Mendoza" />
+          <div>
+            <strong>John Luis Almaraz Mendoza</strong>
+            <span>Gerente Comercial</span>
+            <small>Turismo sostenible</small>
+          </div>
+        </div>
+
+        <div class="team-card">
+          <img src="assets/equipo-Roger.jpg" alt="Roger Rolando Allca Quispe" />
+          <div>
+            <strong>Roger Rolando Allca Quispe</strong>
+            <span>Jefe de Operaciones</span>
+            <small>Logística y coordinación</small>
+          </div>
+        </div>
+
+        <div class="team-card">
+          <img src="assets/equipo-Marco.jpg" alt="Marco Antonio Poma Manani" />
+          <div>
+            <strong>Marco Antonio Poma Manani</strong>
+            <span>Subgerente</span>
+            <small>Experiencia del cliente</small>
+          </div>
+        </div>
+      </div>
+
+      <h3>Reconocimientos y Certificaciones</h3>
+      <div class="cert-grid">
+        <div class="cert-card">
+          <h4>Licencia Oficial</h4>
+          <p>Ministerio de Culturas y Turismo<br/>Licencia Nº 2021-489-0001</p>
+        </div>
+        <div class="cert-card">
+          <h4>Premio Excelencia</h4>
+          <p>Mejor Agencia de Turismo 2023<br/>Cámara Boliviana de Turismo</p>
+        </div>
+        <div class="cert-card">
+          <h4>Certificación Sostenible</h4>
+          <p>Turismo Responsable<br/>Green Tourism Bolivia</p>
+        </div>
+        <div class="cert-card">
+          <h4>Reconocimiento</h4>
+          <p>Innovación Turística 2022<br/>Gobierno Autónomo Departamental</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Paquetes -->
+  <section id="paquetes" class="section hidden">
+    <div class="container">
+      <h2>Paquetes destacados</h2>
+      <div class="top3-grid">
+        <article class="top-card">
+          <img src="assets/uyuni.jpg" alt="Salar de Uyuni" />
+          <div class="top-card-body">
+            <h3>Salar de Uyuni</h3>
+            <p>Tour 3 días, hospedaje 2 noches, traslado 4x4, opción vuelo.</p>
+            <button class="btn-primary reservar-btn" data-departamento="Potosí" data-provincia="Daniel Campos">Reservar</button>
+          </div>
+        </article>
+        <article class="top-card">
+          <img src="assets/amazonia.jpg" alt="Amazonía boliviana" />
+          <div class="top-card-body">
+            <h3>Amazonía boliviana</h3>
+            <p>Eco-lodge, guías locales y navegación por río.</p>
+            <button class="btn-primary reservar-btn" data-departamento="Beni" data-provincia="Ballivián">Reservar</button>
+          </div>
+        </article>
+        <article class="top-card">
+          <img src="assets/titicaca.jpg" alt="Lago Titicaca" />
+          <div class="top-card-body">
+            <h3>Lago Titicaca</h3>
+            <p>Isla del Sol y Luna, hospedaje en comunidad y transporte lacustre.</p>
+            <button class="btn-primary reservar-btn" data-departamento="La Paz" data-provincia="Los Andes">Reservar</button>
+          </div>
+        </article>
+      </div>
+
+      <h2>Paquetes por departamento</h2>
+
+      <!-- La Paz -->
+      <article class="dept">
+        <h3>La Paz</h3>
+        <div class="prov-grid">
+          <div class="prov-card">
+            <img src="assets/lapaz-murillo.jpg" alt="Murillo" />
+            <h4>Murillo (La Paz ciudad)</h4>
+            <p>Teleférico, Valle de la Luna, Mercado de las Brujas, Mirador Killi Killi, Museo Nacional de Arte, Plaza Murillo.</p>
+            <button class="btn-primary reservar-btn" data-departamento="La Paz" data-provincia="Murillo">Reservar</button>
+          </div>
+          <div class="prov-card">
+            <img src="assets/lapaz-losandes.jpg" alt="Los Andes" />
+            <h4>Los Andes (Copacabana)</h4>
+            <p>Lago Titicaca, Isla del Sol, Isla de la Luna, Cerro Calvario.</p>
+            <button class="btn-primary reservar-btn" data-departamento="La Paz" data-provincia="Los Andes">Reservar</button>
+          </div>
+          <div class="prov-card">
+            <img src="assets/lapaz-franztamayo.jpg" alt="Franz Tamayo" />
+            <h4>Franz Tamayo (Apolo)</h4>
+            <p>Parque Nacional Madidi, río Tuichi, comunidades indígenas.</p>
+            <button class="btn-primary reservar-btn" data-departamento="La Paz" data-provincia="Franz Tamayo">Reservar</button>
+          </div>
+          <div class="prov-card">
+            <img src="assets/lapaz-sudyungas.jpg" alt="Sud Yungas" />
+            <h4>Sud Yungas (Coroico)</h4>
+            <p>Ruta de la Muerte, cascadas, plantaciones de café y coca.</p>
+            <button class="btn-primary reservar-btn" data-departamento="La Paz" data-provincia="Sud Yungas">Reservar</button>
+          </div>
+          <div class="prov-card">
+            <img src="assets/lapaz-noryungas.jpg" alt="Nor Yungas" />
+            <h4>Nor Yungas (Chulumani)</h4>
+            <p>Senderos ecológicos, producción de frutas tropicales.</p>
+            <button class="btn-primary reservar-btn" data-departamento="La Paz" data-provincia="Nor Yungas">Reservar</button>
+          </div>
+          <div class="prov-card">
+            <img src="assets/lapaz-pacajes.jpg" alt="Pacajes" />
+            <h4>Pacajes (Caquiaviri)</h4>
+            <p>Charaña, frontera con Perú, paisajes altiplánicos.</p>
+            <button class="btn-primary reservar-btn" data-departamento="La Paz" data-provincia="Pacajes">Reservar</button>
+          </div>
+        </div>
+      </article>
+
+      <!-- Potosí -->
+      <article class="dept">
+        <h3>Potosí</h3>
+        <div class="prov-grid">
+          <div class="prov-card">
+            <img src="assets/potosi-danielcampos.jpg" alt="Daniel Campos" />
+            <h4>Daniel Campos (Uyuni)</h4>
+            <p>Salar de Uyuni, Isla Incahuasi, Cementerio de trenes, Ojos del Salar.</p>
+            <button class="btn-primary reservar-btn" data-departamento="Potosí" data-provincia="Daniel Campos">Reservar</button>
+          </div>
+          <div class="prov-card">
+            <img src="assets/potosi-tomasfrias.jpg" alt="Tomás Frías" />
+            <h4>Tomás Frías (Potosí ciudad)</h4>
+            <p>Casa de la Moneda, Cerro Rico, iglesias coloniales.</p>
+            <button class="btn-primary reservar-btn" data-departamento="Potosí" data-provincia="Tomás Frías">Reservar</button>
+          </div>
+          <div class="prov-card">
+            <img src="assets/potosi-norchichas.jpg" alt="Nor Chichas" />
+            <h4>Nor Chichas (Tupiza)</h4>
+            <p>Quebrada de Palala, Valle de los Machos, El Sillar.</p>
+            <button class="btn-primary reservar-btn" data-departamento="Potosí" data-provincia="Nor Chichas">Reservar</button>
+          </div>
+          <div class="prov-card">
+            <img src="assets/potosi-sudlipez.jpg" alt="Sud Lípez" />
+            <h4>Sud Lípez</h4>
+            <p>Laguna Colorada, Laguna Verde, Árbol de Piedra, Géiseres Sol de Mañana.</p>
+            <button class="btn-primary reservar-btn" data-departamento="Potosí" data-provincia="Sud Lípez">Reservar</button>
+          </div>
+          <div class="prov-card">
+            <img src="assets/potosi-antonioquijarro.jpg" alt="Antonio Quijarro" />
+            <h4>Antonio Quijarro (Colchani)</h4>
+            <p>Hoteles de sal, artesanías.</p>
+            <button class="btn-primary reservar-btn" data-departamento="Potosí" data-provincia="Antonio Quijarro">Reservar</button>
+          </div>
+        </div>
+      </article>
+
+      <!-- Santa Cruz -->
+      <article class="dept">
+        <h3>Santa Cruz</h3>
+        <div class="prov-grid">
+          <div class="prov-card">
+            <img src="assets/scz-andresibanez.jpg" alt="Andrés Ibáñez" />
+            <h4>Andrés Ibáñez (Santa Cruz ciudad)</h4>
+            <p>Biocentro Güembé, Lomas de Arena, Jardín Botánico.</p>
+            <button class="btn-primary reservar-btn" data-departamento="Santa Cruz" data-provincia="Andrés Ibáñez">Reservar</button>
+          </div>
+          <div class="prov-card">
+            <img src="assets/scz-chiquitos.jpg" alt="Chiquitos" />
+            <h4>Chiquitos</h4>
+            <p>Misiones Jesuíticas, música barroca.</p>
+            <button class="btn-primary reservar-btn" data-departamento="Santa Cruz" data-provincia="Chiquitos">Reservar</button>
+          </div>
+          <div class="prov-card">
+            <img src="assets/scz-ichilo.jpg" alt="Ichilo" />
+            <h4>Ichilo (Buena Vista)</h4>
+            <p>Parque Nacional Amboró, observación de aves.</p>
+            <button class="btn-primary reservar-btn" data-departamento="Santa Cruz" data-provincia="Ichilo">Reservar</button>
+          </div>
+          <div class="prov-card">
+            <img src="assets/scz-velasco.jpg" alt="Velasco" />
+            <h4>Velasco (San Ignacio)</h4>
+            <p>Arquitectura colonial, cultura chiquitana.</p>
+            <button class="btn-primary reservar-btn" data-departamento="Santa Cruz" data-provincia="Velasco">Reservar</button>
+          </div>
+          <div class="prov-card">
+            <img src="assets/scz-cordillera.jpg" alt="Cordillera" />
+            <h4>Cordillera (Camiri)</h4>
+            <p>Parque Kaa-Iya del Gran Chaco, fauna silvestre.</p>
+            <button class="btn-primary reservar-btn" data-departamento="Santa Cruz" data-provincia="Cordillera">Reservar</button>
+          </div>
+          <div class="prov-card">
+            <img src="assets/scz-vallegrande.jpg" alt="Vallegrande" />
+            <h4>Vallegrande</h4>
+            <p>Ruta del Che Guevara, museos y sitios históricos.</p>
+            <button class="btn-primary reservar-btn" data-departamento="Santa Cruz" data-provincia="Vallegrande">Reservar</button>
+          </div>
+        </div>
+      </article>
+
+      <!-- Cochabamba -->
+      <article class="dept">
+        <h3>Cochabamba</h3>
+        <div class="prov-grid">
+          <div class="prov-card">
+            <img src="assets/cbba-cercado.jpg" alt="Cercado" />
+            <h4>Cercado (Cochabamba ciudad)</h4>
+            <p>Cristo de la Concordia, Parque Tunari, La Cancha.</p>
+            <button class="btn-primary reservar-btn" data-departamento="Cochabamba" data-provincia="Cercado">Reservar</button>
+          </div>
+          <div class="prov-card">
+            <img src="assets/cbba-chapare.jpg" alt="Chapare" />
+            <h4>Chapare (Villa Tunari)</h4>
+            <p>Parque Machía, rafting, turismo ecológico.</p>
+            <button class="btn-primary reservar-btn" data-departamento="Cochabamba" data-provincia="Chapare">Reservar</button>
+          </div>
+          <div class="prov-card">
+            <img src="assets/cbba-carrasco.jpg" alt="Carrasco" />
+            <h4>Carrasco (Incachaca)</h4>
+            <p>Cascadas, puentes colgantes, bosque húmedo.</p>
+            <button class="btn-primary reservar-btn" data-departamento="Cochabamba" data-provincia="Carrasco">Reservar</button>
+          </div>
+          <div class="prov-card">
+            <img src="assets/cbba-ayopaya.jpg" alt="Ayopaya" />
+            <h4>Ayopaya (Morochata)</h4>
+            <p>Trekking, lagunas altoandinas.</p>
+            <button class="btn-primary reservar-btn" data-departamento="Cochabamba" data-provincia="Ayopaya">Reservar</button>
+          </div>
+          <div class="prov-card">
+            <img src="assets/cbba-arani.jpg" alt="Arani" />
+            <h4>Arani</h4>
+            <p>Panadería tradicional, iglesia colonial.</p>
+            <button class="btn-primary reservar-btn" data-departamento="Cochabamba" data-provincia="Arani">Reservar</button>
+          </div>
+        </div>
+      </article>
+
+      <!-- Beni -->
+      <article class="dept">
+        <h3>Beni</h3>
+        <div class="prov-grid">
+          <div class="prov-card">
+            <img src="assets/beni-cercado.jpg" alt="Cercado" />
+            <h4>Cercado (Trinidad)</h4>
+            <p>Museo Ictícola, lagunas, paseos en bote.</p>
+            <button class="btn-primary reservar-btn" data-departamento="Beni" data-provincia="Cercado">Reservar</button>
+          </div>
+          <div class="prov-card">
+            <img src="assets/beni-yacuma.jpg" alt="Yacuma" />
+            <h4>Yacuma (Santa Rosa)</h4>
+            <p>Pampas del Yacuma, avistamiento de fauna.</p>
+            <button class="btn-primary reservar-btn" data-departamento="Beni" data-provincia="Yacuma">Reservar</button>
+          </div>
+          <div class="prov-card">
+            <img src="assets/beni-moxos.jpg" alt="Moxos" />
+            <h4>Moxos (San Ignacio de Moxos)</h4>
+            <p>Festividades tradicionales, cultura moxeña.</p>
+            <button class="btn-primary reservar-btn" data-departamento="Beni" data-provincia="Moxos">Reservar</button>
+          </div>
+          <div class="prov-card">
+            <img src="assets/beni-ballivian.jpg" alt="Ballivián" />
+            <h4>Ballivián (Rurrenabaque)</h4>
+            <p>Puerta de entrada al Madidi y Pampas.</p>
+            <button class="btn-primary reservar-btn" data-departamento="Beni" data-provincia="Ballivián">Reservar</button>
+          </div>
+          <div class="prov-card">
+            <img src="assets/beni-marban.jpg" alt="Marbán" />
+            <h4>Marbán</h4>
+            <p>Laguna Suárez, turismo acuático.</p>
+            <button class="btn-primary reservar-btn" data-departamento="Beni" data-provincia="Marbán">Reservar</button>
+          </div>
+        </div>
+      </article>
+
+      <!-- Tarija -->
+      <article class="dept">
+        <h3>Tarija</h3>
+        <div class="prov-grid">
+          <div class="prov-card">
+            <img src="assets/tarija-cercado.jpg" alt="Cercado" />
+            <h4>Cercado (Tarija ciudad)</h4>
+            <p>Ruta del vino y singani, Casa Dorada, miradores.</p>
+            <button class="btn-primary reservar-btn" data-departamento="Tarija" data-provincia="Cercado">Reservar</button>
+          </div>
+          <div class="prov-card">
+            <img src="assets/tarija-mendez.jpg" alt="Méndez" />
+            <h4>Méndez (San Lorenzo)</h4>
+            <p>Casa de Moto Méndez, arquitectura colonial.</p>
+            <button class="btn-primary reservar-btn" data-departamento="Tarija" data-provincia="Méndez">Reservar</button>
+          </div>
+          <div class="prov-card">
+            <img src="assets/tarija-granchaco.jpg" alt="Gran Chaco" />
+            <h4>Gran Chaco (Yacuiba)</h4>
+            <p>Cultura chaqueña, petroglifos, gastronomía.</p>
+            <button class="btn-primary reservar-btn" data-departamento="Tarija" data-provincia="Gran Chaco">Reservar</button>
+          </div>
+          <div class="prov-card">
+            <img src="assets/tarija-bermejo.jpg" alt="Bermejo" />
+            <h4>Bermejo</h4>
+            <p>Producción de caña de azúcar, río Bermejo.</p>
+            <button class="btn-primary reservar-btn" data-departamento="Tarija" data-provincia="Bermejo">Reservar</button>
+          </div>
+        </div>
+      </article>
+
+      <!-- Chuquisaca -->
+      <article class="dept">
+        <h3>Chuquisaca</h3>
+        <div class="prov-grid">
+          <div class="prov-card">
+            <img src="assets/chuquisaca-oropeza.jpg" alt="Oropeza" />
+            <h4>Oropeza (Sucre)</h4>
+            <p>Casa de la Libertad, Parque Cretácico, Recoleta.</p>
+            <button class="btn-primary reservar-btn" data-departamento="Chuquisaca" data-provincia="Oropeza">Reservar</button>
+          </div>
+          <div class="prov-card">
+            <img src="assets/chuquisaca-zudanez.jpg" alt="Zudáñez" />
+            <h4>Zudáñez (Tarabuco)</h4>
+            <p>Mercado indígena, textiles, cultura yampara.</p>
+            <button class="btn-primary reservar-btn" data-departamento="Chuquisaca" data-provincia="Zudáñez">Reservar</button>
+          </div>
+          <div class="prov-card">
+            <img src="assets/chuquisaca-azurduy.jpg" alt="Azurduy" />
+            <h4>Azurduy (Villa Serrano)</h4>
+            <p>Música tradicional, paisajes serranos.</p>
+            <button class="btn-primary reservar-btn" data-departamento="Chuquisaca" data-provincia="Azurduy">Reservar</button>
+          </div>
+          <div class="prov-card">
+            <img src="assets/chuquisaca-tomina.jpg" alt="Tomina" />
+            <h4>Tomina (Padilla)</h4>
+            <p>Festividades religiosas, arquitectura colonial.</p>
+            <button class="btn-primary reservar-btn" data-departamento="Chuquisaca" data-provincia="Tomina">Reservar</button>
+          </div>
+        </div>
+      </article>
+
+      <!-- Oruro -->
+      <article class="dept">
+        <h3>Oruro</h3>
+        <div class="prov-grid">
+          <div class="prov-card">
+            <img src="assets/oruro-cercado.jpg" alt="Cercado" />
+            <h4>Cercado (Oruro ciudad)</h4>
+            <p>Carnaval de Oruro, Santuario del Socavón, Museo Minero.</p>
+            <button class="btn-primary reservar-btn" data-departamento="Oruro" data-provincia="Cercado">Reservar</button>
+          </div>
+          <div class="prov-card">
+            <img src="assets/oruro-sajama.jpg" alt="Sajama" />
+            <h4>Sajama (Curahuara de Carangas)</h4>
+            <p>Parque Nacional Sajama, aguas termales, iglesias coloniales.</p>
+            <button class="btn-primary reservar-btn" data-departamento="Oruro" data-provincia="Sajama">Reservar</button>
+          </div>
+          <div class="prov-card">
+            <img src="assets/oruro-litoral.jpg" alt="Litoral" />
+            <h4>Litoral</h4>
+            <p>Desierto de salinas, paisajes altiplánicos.</p>
+            <button class="btn-primary reservar-btn" data-departamento="Oruro" data-provincia="Litoral">Reservar</button>
+          </div>
+        </div>
+      </article>
+
+      <!-- Pando -->
+      <article class="dept">
+        <h3>Pando</h3>
+        <div class="prov-grid">
+          <div class="prov-card">
+            <img src="assets/pando-nicolassuarez.jpg" alt="Nicolás Suárez" />
+            <h4>Nicolás Suárez (Cobija)</h4>
+            <p>Puente internacional, mercado fronterizo, turismo amazónico.</p>
+            <button class="btn-primary reservar-btn" data-departamento="Pando" data-provincia="Nicolás Suárez">Reservar</button>
+          </div>
+          <div class="prov-card">
+            <img src="assets/pando-manuripi.jpg" alt="Manuripi" />
+            <h4>Manuripi</h4>
+            <p>Reserva Manuripi-Heath, biodiversidad, lagunas amazónicas.</p>
+            <button class="btn-primary reservar-btn" data-departamento="Pando" data-provincia="Manuripi">Reservar</button>
+          </div>
+          <div class="prov-card">
+            <img src="assets/pando-abuna.jpg" alt="Abuná" />
+            <h4>Abuná</h4>
+            <p>Comunidades indígenas, ríos amazónicos.</p>
+            <button class="btn-primary reservar-btn" data-departamento="Pando" data-provincia="Abuná">Reservar</button>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- Reservas -->
+  <section id="reservas" class="section hidden">
+    <div class="container reservation">
+      <h2>Reservas</h2>
+      <p class="section-desc">Completa tus datos para la factura. El destino viene del paquete seleccionado.</p>
+
+      <div class="destino-box">
+        <div class="field">
+          <label>Departamento seleccionado</label>
+          <input id="destDeptoDisplay" readonly />
+        </div>
+        <div class="field">
+          <label>Provincia seleccionada</label>
+          <input id="destProvDisplay" readonly />
+        </div>
+      </div>
+
+      <form id="formFactura" novalidate>
+        <fieldset>
+          <legend>Datos para la factura</legend>
+          <div class="grid-2">
+            <div class="field">
+              <label for="nombreFactura">Nombre completo</label>
+              <input id="nombreFactura" name="nombreFactura" required />
+              <small class="error"></small>
+            </div>
+            <div class="field">
+              <label for="nitFactura">NIT o CI</label>
+              <input id="nitFactura" name="nitFactura" required />
+              <small class="error"></small>
+            </div>
+            <div class="field">
+              <label for="correoFactura">Correo electrónico</label>
+              <input type="email" id="correoFactura" name="correoFactura" required />
+              <small class="error"></small>
+            </div>
+            <div class="field">
+              <label for="celularFactura">Celular</label>
+              <input type="tel" id="celularFactura" name="celularFactura" required />
+              <small class="error"></small>
+            </div>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>Pago</legend>
+          <div class="pay-grid">
+            <div class="qr-box">
+              <h4>Escanea para pagar</h4>
+              <img src="assets/qr-ejemplo.png" alt="QR de pago" />
+              <p>Se envió un enlace por WhatsApp y correo con este QR (simulado).</p>
+            </div>
+            <div class="field">
+              <label for="comprobante">Número de comprobante</label>
+              <input id="comprobante" name="comprobante" placeholder="Ej. 123456789" />
+              <small class="error"></small>
+            </div>
+          </div>
+        </fieldset>
+
+        <div class="actions">
+          <button type="submit" class="btn-primary">Confirmar reserva</button>
+          <button type="reset" class="btn-secondary">Limpiar</button>
+        </div>
+
+        <div id="resumen" class="summary hidden">
+          <h3>Resumen</h3>
+          <pre id="resumenContenido"></pre>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <!-- Contacto -->
+  <section id="contacto" class="section hidden">
+    <div class="container contact">
+      <h2>Contacto</h2>
+      <div class="footer-grid">
+        <div>
+          <h3>Senderos del Sol</h3>
+          <p>Una empresa creada para descubrir los tesoros de Bolivia.</p>
+        </div>
+        <div>
+          <h3>Enlaces rápidos</h3>
+          <ul>
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#nosotros">Descubre Más Sobre Nosotros</a></li>
+            <li><a href="#paquetes">Paquetes</a></li>
+            <!-- Eliminado enlace a Reservas -->
+          </ul>
+        </div>
+        <div>
+          <h3>Contacto</h3>
+          <p>Tel: +591 732 45697</p>
+          <p>Correo: info@senderosdelsol.bo</p>
+          <p>El Alto, La Paz - Bolivia</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Modal: Login -->
+  <div class="modal" id="modalLogin" aria-hidden="true">
+    <div class="modal-dialog">
+      <h3>Acceso cliente</h3>
+      <form id="formLogin" novalidate>
+        <div class="field">
+          <label for="loginUsuario">Usuario</label>
+          <input type="text" id="loginUsuario" required />
+          <small class="error"></small>
+        </div>
+        <div class="field">
+          <label for="loginPassword">Contraseña</label>
+          <input type="password" id="loginPassword" required />
+          <small class="error"></small>
+        </div>
+        <div class="actions">
+          <button type="submit" class="btn-primary">Iniciar sesión</button>
+          <button type="button" class="btn-secondary" data-close="#modalLogin">Cancelar</button>
+        </div>
+        <p class="modal-note">¿No tienes cuenta?
+          <button type="button" class="link-like" id="openRegistroFromLogin">Regístrate aquí</button>
+        </p>
+      </form>
+      <div class="feedback" id="loginFeedback"></div>
+    </div>
+  </div>
+
+  <!-- Modal: Registro -->
+  <div class="modal" id="modalRegistro" aria-hidden="true">
+    <div class="modal-dialog">
+      <h3>Registro de Nuevo Cliente</h3>
+      <form id="formRegistro" novalidate>
+        <fieldset>
+          <legend>Datos personales</legend>
+          <div class="grid-2">
+            <div class="field">
+              <label for="regNombres">Nombres</label>
+              <input id="regNombres" required />
+              <small class="error"></small>
+            </div>
+            <div class="field">
+              <label for="regApellidos">Apellidos</label>
+              <input id="regApellidos" required />
+              <small class="error"></small>
+            </div>
+            <div class="field">
+              <label for="regNacimiento">Fecha de nacimiento</label>
+              <input type="date" id="regNacimiento" required />
+              <small class="error"></small>
+            </div>
+            <div class="field">
+              <label for="regCI">Carnet - CI</label>
+              <input id="regCI" required />
+              <small class="error"></small>
+            </div>
+            <div class="field">
+              <label for="regCorreo">Correo electrónico</label>
+              <input type="email" id="regCorreo" required />
+              <small class="error"></small>
+            </div>
+            <div class="field">
+              <label for="regContacto">Celular o pasaporte</label>
+              <input id="regContacto" required />
+              <small class="error"></small>
+            </div>
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend>Credenciales</legend>
+          <div class="grid-2">
+            <div class="field">
+              <label for="regUsuario">Usuario</label>
+              <input id="regUsuario" required />
+              <small class="error"></small>
+            </div>
+            <div class="field">
+              <label for="regPass">Contraseña</label>
+              <input type="password" id="regPass" required />
+              <small class="error"></small>
+            </div>
+            <div class="field">
+              <label for="regPass2">Verificar contraseña</label>
+              <input type="password" id="regPass2" required />
+              <small class="error"></small>
+            </div>
+          </div>
+        </fieldset>
+        <div class="actions">
+          <button type="submit" class="btn-primary">Crear cliente</button>
+          <button type="button" class="btn-secondary" data-close="#modalRegistro">Cancelar</button>
+        </div>
+      </form>
+      <div class="feedback" id="registroFeedback"></div>
+    </div>
+  </div>
+
+  <!-- Modal: Pre-reserva desde paquete -->
+  <div class="modal" id="modalPreReserva" aria-hidden="true">
+    <div class="modal-dialog">
+      <h3>Detalles del paquete</h3>
+      <form id="formPreReserva" novalidate>
+        <div class="grid-2">
+          <div class="field">
+            <label for="preDias">Días de turismo</label>
+            <input type="number" id="preDias" min="1" max="20" value="3" required />
+            <small class="error"></small>
+          </div>
+          <div class="field">
+            <label for="prePersonas">Cantidad de personas</label>
+            <input type="number" id="prePersonas" min="1" max="20" value="2" required />
+            <small class="error"></small>
+          </div>
+          <div class="field">
+            <label for="preTransporte">Transporte</label>
+            <select id="preTransporte" required>
+              <option value="">Selecciona</option>
+              <option>Vuelo</option>
+              <option>Terrestre</option>
+              <option>Mixto</option>
+            </select>
+            <small class="error"></small>
+          </div>
+          <div class="field">
+            <label for="preHospedaje">Hospedaje</label>
+            <select id="preHospedaje" required>
+              <option value="">Selecciona</option>
+              <option>Hostal</option>
+              <option>Hotel 3 *</option>
+              <option>Hotel 4 *</option>
+              <option>Hotel 5 *</option>
+              <option>Eco-lodge</option>
+              <option>Comunidad</option>
+            </select>
+            <small class="error"></small>
+          </div>
+          <div class="field">
+            <label for="preFechaInicio">Fecha inicio</label>
+            <input type="date" id="preFechaInicio" required />
+            <small class="error"></small>
+          </div>
+          <div class="field">
+            <label for="preFechaFin">Fecha fin</label>
+            <input type="date" id="preFechaFin" required />
+            <small class="error"></small>
+          </div>
+        </div>
+        <div class="actions">
+          <button type="submit" class="btn-primary">Aceptar</button>
+          <button type="button" class="btn-secondary" data-close="#modalPreReserva">Cancelar</button>
+        </div>
+      </form>
+      <div class="feedback" id="preReservaFeedback"></div>
+    </div>
+  </div>
+
+  <script src="provincias.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
